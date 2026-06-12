@@ -1,0 +1,89 @@
+2026-06-12 13:15:02,835 - [Schedules] - INFO - Scheduler started
+2026-06-12 13:15:02,840 - [Schedules] - INFO - Scheduler started
+2026-06-12 13:15:02,845 - [Schedules] - INFO - Reload from DB called. Current enabled schedules: 
+2026-06-12 13:15:05,135 - [Schedules] - INFO - Stats collection frequency set to 30 seconds
+2026-06-12 13:15:05,659 - [Schedules] - INFO - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+2026-06-12 13:15:05,661 - [Schedules] - INFO - Launching Scheduler Thread...
+2026-06-12 13:15:05,663 - [Schedules] - INFO - Launching command thread...
+2026-06-12 13:15:05,665 - [Schedules] - INFO - Launching log watcher...
+2026-06-12 13:15:05,668 - [Schedules] - INFO - Launching realtime thread...
+2026-06-12 13:15:05,671 - [Schedules] - INFO - Refreshing big bucket cache on start
+2026-06-12 13:15:05,674 - [Schedules] - INFO - Added job "Stats.record_stats" to job store "default"
+2026-06-12 13:15:05,677 - [Schedules] - INFO - Scheduler started
+2026-06-12 13:15:05,679 - [Schedules] - INFO - Checking for Crafty updates...
+2026-06-12 13:15:05,689 - [Schedules] - INFO - Added job "TasksManager.check_for_old_logs" to job store "default"
+2026-06-12 13:15:09,688 - [Schedules] - INFO - No updates found! You are on the most up to date Crafty version.
+2026-06-12 13:15:09,689 - [Schedules] - INFO - Refreshing Gravatar PFPs...
+2026-06-12 13:15:15,254 - [Schedules] - INFO - Added job "TasksManager.crafty_maintenance" to job store "default"
+2026-06-12 13:15:15,255 - [Schedules] - INFO - Added job "Controller.write_auth_tracker" to job store "default"
+2026-06-12 13:15:15,257 - [Schedules] - INFO - Added job "TOTPController.purge_pending" to job store "default"
+2026-06-12 13:15:15,260 - [Schedules] - INFO - Added job "PasskeyController.purge_expired_challenges" to job store "default"
+2026-06-12 13:15:15,263 - [Schedules] - INFO - Loaded schedules. Current enabled schedules: 
+2026-06-12 13:15:15,264 - [Schedules] - INFO - JOB: Stats.record_stats (trigger: interval[0:00:30], next run at: 2026-06-12 13:15:35 WIB)
+2026-06-12 13:15:15,266 - [Schedules] - INFO - JOB: Controller.write_auth_tracker (trigger: interval[0:05:00], next run at: 2026-06-12 13:20:15 WIB)
+2026-06-12 13:15:15,268 - [Schedules] - INFO - JOB: PasskeyController.purge_expired_challenges (trigger: interval[1:00:00], next run at: 2026-06-12 14:15:15 WIB)
+2026-06-12 13:15:15,269 - [Schedules] - INFO - JOB: TasksManager.check_for_old_logs (trigger: interval[6:00:00], next run at: 2026-06-12 19:15:05 WIB)
+2026-06-12 13:15:15,270 - [Schedules] - INFO - JOB: TasksManager.crafty_maintenance (trigger: interval[12:00:00], next run at: 2026-06-13 01:15:15 WIB)
+2026-06-12 13:15:15,271 - [Schedules] - INFO - JOB: TOTPController.purge_pending (trigger: interval[1 day, 0:00:00], next run at: 2026-06-13 13:15:15 WIB)
+2026-06-12 13:15:17,660 - [Schedules] - INFO - Scheduling big bucket cache refresh service every 12 hours
+2026-06-12 13:15:17,662 - [Schedules] - INFO - Added job "BigBucket.refresh_cache" to job store "default"
+2026-06-12 13:15:35,660 - [Schedules] - INFO - Running job "Stats.record_stats (trigger: interval[0:00:30], next run at: 2026-06-12 13:16:05 WIB)" (scheduled at 2026-06-12 13:15:35.659631+07:00)
+2026-06-12 13:15:36,184 - [Schedules] - INFO - Job "Stats.record_stats (trigger: interval[0:00:30], next run at: 2026-06-12 13:16:05 WIB)" executed successfully
+2026-06-12 13:15:36,186 - [Schedules] - INFO - Event job ID is not numerical. Assuming it's stats - not stored in DB. Moving on.
+2026-06-12 13:16:05,660 - [Schedules] - INFO - Running job "Stats.record_stats (trigger: interval[0:00:30], next run at: 2026-06-12 13:16:35 WIB)" (scheduled at 2026-06-12 13:16:05.659631+07:00)
+2026-06-12 13:16:06,177 - [Schedules] - INFO - Job "Stats.record_stats (trigger: interval[0:00:30], next run at: 2026-06-12 13:16:35 WIB)" executed successfully
+2026-06-12 13:16:06,179 - [Schedules] - INFO - Event job ID is not numerical. Assuming it's stats - not stored in DB. Moving on.
+2026-06-12 13:16:35,660 - [Schedules] - INFO - Running job "Stats.record_stats (trigger: interval[0:00:30], next run at: 2026-06-12 13:17:05 WIB)" (scheduled at 2026-06-12 13:16:35.659631+07:00)
+2026-06-12 13:16:36,180 - [Schedules] - INFO - Job "Stats.record_stats (trigger: interval[0:00:30], next run at: 2026-06-12 13:17:05 WIB)" executed successfully
+2026-06-12 13:16:36,182 - [Schedules] - INFO - Event job ID is not numerical. Assuming it's stats - not stored in DB. Moving on.
+2026-06-12 13:16:43,165 - [Schedules] - INFO - Scheduler started
+2026-06-12 13:16:43,168 - [Schedules] - INFO - Scheduler started
+2026-06-12 13:16:43,183 - [Schedules] - INFO - Added job "ServerInstance.calc_dir_size" to job store "default"
+2026-06-12 13:16:43,185 - [Schedules] - INFO - Added job "ServerInstance.cache_players" to job store "default"
+2026-06-12 13:16:43,254 - [Schedules] - INFO - Added job "ServerInstance.check_server_version" to job store "default"
+2026-06-12 13:16:48,186 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:16:53 WIB)" (scheduled at 2026-06-12 13:16:48.185143+07:00)
+2026-06-12 13:16:48,188 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:16:53 WIB)" executed successfully
+2026-06-12 13:16:53,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:16:58 WIB)" (scheduled at 2026-06-12 13:16:53.185143+07:00)
+2026-06-12 13:16:53,187 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:16:58 WIB)" executed successfully
+2026-06-12 13:16:58,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:03 WIB)" (scheduled at 2026-06-12 13:16:58.185143+07:00)
+2026-06-12 13:16:58,187 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:03 WIB)" executed successfully
+2026-06-12 13:17:03,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:08 WIB)" (scheduled at 2026-06-12 13:17:03.185143+07:00)
+2026-06-12 13:17:03,187 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:08 WIB)" executed successfully
+2026-06-12 13:17:05,660 - [Schedules] - INFO - Running job "Stats.record_stats (trigger: interval[0:00:30], next run at: 2026-06-12 13:17:35 WIB)" (scheduled at 2026-06-12 13:17:05.659631+07:00)
+2026-06-12 13:17:06,177 - [Schedules] - INFO - Job "Stats.record_stats (trigger: interval[0:00:30], next run at: 2026-06-12 13:17:35 WIB)" executed successfully
+2026-06-12 13:17:06,181 - [Schedules] - INFO - Event job ID is not numerical. Assuming it's stats - not stored in DB. Moving on.
+2026-06-12 13:17:08,186 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:13 WIB)" (scheduled at 2026-06-12 13:17:08.185143+07:00)
+2026-06-12 13:17:08,190 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:13 WIB)" executed successfully
+2026-06-12 13:17:13,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:18 WIB)" (scheduled at 2026-06-12 13:17:13.185143+07:00)
+2026-06-12 13:17:13,187 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:18 WIB)" executed successfully
+2026-06-12 13:17:18,186 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:23 WIB)" (scheduled at 2026-06-12 13:17:18.185143+07:00)
+2026-06-12 13:17:18,188 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:23 WIB)" executed successfully
+2026-06-12 13:17:23,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:28 WIB)" (scheduled at 2026-06-12 13:17:23.185143+07:00)
+2026-06-12 13:17:23,187 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:28 WIB)" executed successfully
+2026-06-12 13:17:28,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:33 WIB)" (scheduled at 2026-06-12 13:17:28.185143+07:00)
+2026-06-12 13:17:28,187 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:33 WIB)" executed successfully
+2026-06-12 13:17:33,186 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:38 WIB)" (scheduled at 2026-06-12 13:17:33.185143+07:00)
+2026-06-12 13:17:33,188 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:38 WIB)" executed successfully
+2026-06-12 13:17:35,660 - [Schedules] - INFO - Running job "Stats.record_stats (trigger: interval[0:00:30], next run at: 2026-06-12 13:18:05 WIB)" (scheduled at 2026-06-12 13:17:35.659631+07:00)
+2026-06-12 13:17:36,175 - [Schedules] - INFO - Job "Stats.record_stats (trigger: interval[0:00:30], next run at: 2026-06-12 13:18:05 WIB)" executed successfully
+2026-06-12 13:17:36,176 - [Schedules] - INFO - Event job ID is not numerical. Assuming it's stats - not stored in DB. Moving on.
+2026-06-12 13:17:38,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:43 WIB)" (scheduled at 2026-06-12 13:17:38.185143+07:00)
+2026-06-12 13:17:38,188 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:43 WIB)" executed successfully
+2026-06-12 13:17:43,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:48 WIB)" (scheduled at 2026-06-12 13:17:43.185143+07:00)
+2026-06-12 13:17:43,187 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:48 WIB)" executed successfully
+2026-06-12 13:17:48,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:53 WIB)" (scheduled at 2026-06-12 13:17:48.185143+07:00)
+2026-06-12 13:17:48,187 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:53 WIB)" executed successfully
+2026-06-12 13:17:53,186 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:58 WIB)" (scheduled at 2026-06-12 13:17:53.185143+07:00)
+2026-06-12 13:17:53,188 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:17:58 WIB)" executed successfully
+2026-06-12 13:17:58,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:18:03 WIB)" (scheduled at 2026-06-12 13:17:58.185143+07:00)
+2026-06-12 13:17:58,187 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:18:03 WIB)" executed successfully
+2026-06-12 13:18:03,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:18:08 WIB)" (scheduled at 2026-06-12 13:18:03.185143+07:00)
+2026-06-12 13:18:03,187 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:18:08 WIB)" executed successfully
+2026-06-12 13:18:05,660 - [Schedules] - INFO - Running job "Stats.record_stats (trigger: interval[0:00:30], next run at: 2026-06-12 13:18:35 WIB)" (scheduled at 2026-06-12 13:18:05.659631+07:00)
+2026-06-12 13:18:06,180 - [Schedules] - INFO - Job "Stats.record_stats (trigger: interval[0:00:30], next run at: 2026-06-12 13:18:35 WIB)" executed successfully
+2026-06-12 13:18:06,181 - [Schedules] - INFO - Event job ID is not numerical. Assuming it's stats - not stored in DB. Moving on.
+2026-06-12 13:18:08,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:18:13 WIB)" (scheduled at 2026-06-12 13:18:08.185143+07:00)
+2026-06-12 13:18:08,188 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:18:13 WIB)" executed successfully
+2026-06-12 13:18:13,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:18:18 WIB)" (scheduled at 2026-06-12 13:18:13.185143+07:00)
+2026-06-12 13:18:13,187 - [Schedules] - INFO - Job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:18:18 WIB)" executed successfully
+2026-06-12 13:18:18,185 - [Schedules] - INFO - Running job "ServerInstance.cache_players (trigger: interval[0:00:05], next run at: 2026-06-12 13:18:23 WIB)" (scheduled at 2026-06-12 13:18:18.185143+07:00)

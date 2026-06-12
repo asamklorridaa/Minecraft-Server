@@ -1,0 +1,197 @@
+2026-06-12 13:14:53,378 - [Crafty] - INFO     - __main__ - ***** Crafty Controller Started *****
+2026-06-12 13:14:53,394 - [Crafty] - INFO     - app.classes.shared.migration - Starting migrations
+2026-06-12 13:14:53,462 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210813111015_init"
+2026-06-12 13:14:53,477 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210813111015_init"
+2026-06-12 13:14:53,506 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210819155737_permissions"
+2026-06-12 13:14:53,520 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210819155737_permissions"
+2026-06-12 13:14:53,533 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210822092240_crafty_permissions"
+2026-06-12 13:14:53,539 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210822092240_crafty_permissions"
+2026-06-12 13:14:53,549 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210822101530_delete_User_Servers"
+2026-06-12 13:14:53,554 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210822101530_delete_User_Servers"
+2026-06-12 13:14:53,562 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210824205501_permissions_limits_1"
+2026-06-12 13:14:53,584 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210824205501_permissions_limits_1"
+2026-06-12 13:14:53,597 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210915205501_backup_schedule"
+2026-06-12 13:14:53,605 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210915205501_backup_schedule"
+2026-06-12 13:14:53,616 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210915205501_crash"
+2026-06-12 13:14:53,628 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210915205501_crash"
+2026-06-12 13:14:53,639 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210915205501_cron_task"
+2026-06-12 13:14:53,647 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210915205501_cron_task"
+2026-06-12 13:14:53,656 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210915205501_first_run_"
+2026-06-12 13:14:53,665 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210915205501_first_run_"
+2026-06-12 13:14:53,674 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210915205501_one_time_task"
+2026-06-12 13:14:53,684 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210915205501_one_time_task"
+2026-06-12 13:14:53,694 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210915205501_server_type"
+2026-06-12 13:14:53,707 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210915205501_server_type"
+2026-06-12 13:14:53,722 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210915205501_user_email"
+2026-06-12 13:14:53,734 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210915205501_user_email"
+2026-06-12 13:14:53,748 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210915205501_users_log_path"
+2026-06-12 13:14:53,765 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210915205501_users_log_path"
+2026-06-12 13:14:53,775 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210915205501_waiting_start_1"
+2026-06-12 13:14:53,784 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210915205501_waiting_start_1"
+2026-06-12 13:14:53,796 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210915205501_waiting_start_1 copy"
+2026-06-12 13:14:53,803 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210915205501_waiting_start_1 copy"
+2026-06-12 13:14:53,814 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20210929205501_user_lang"
+2026-06-12 13:14:53,828 - [Crafty] - INFO     - app.classes.shared.migration - Done "20210929205501_user_lang"
+2026-06-12 13:14:53,840 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20211120221511_api_keys"
+2026-06-12 13:14:53,853 - [Crafty] - INFO     - app.classes.shared.migration - Done "20211120221511_api_keys"
+2026-06-12 13:14:53,863 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20211121233959_multi_api_keys"
+2026-06-12 13:14:53,870 - [Crafty] - INFO     - app.classes.shared.migration - Done "20211121233959_multi_api_keys"
+2026-06-12 13:14:53,881 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220223_ignored_exits"
+2026-06-12 13:14:53,894 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220223_ignored_exits"
+2026-06-12 13:14:53,903 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220223_schedule_reaction"
+2026-06-12 13:14:53,912 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220223_schedule_reaction"
+2026-06-12 13:14:53,922 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220226_server_order"
+2026-06-12 13:14:53,942 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220226_server_order"
+2026-06-12 13:14:53,952 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220226_server_order copy"
+2026-06-12 13:14:53,968 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220226_server_order copy"
+2026-06-12 13:14:53,979 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220227162446_backup_options"
+2026-06-12 13:14:53,986 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220227162446_backup_options"
+2026-06-12 13:14:53,999 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220302_compress_backups"
+2026-06-12 13:14:54,012 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220302_compress_backups"
+2026-06-12 13:14:54,022 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220303_downloading"
+2026-06-12 13:14:54,034 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220303_downloading"
+2026-06-12 13:14:54,047 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220312_support_log_status"
+2026-06-12 13:14:54,063 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220312_support_log_status"
+2026-06-12 13:14:54,109 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220618_crafty_api_secret"
+2026-06-12 13:14:54,121 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220618_crafty_api_secret"
+2026-06-12 13:14:54,136 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220620_backup_shutdown"
+2026-06-12 13:14:54,150 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220620_backup_shutdown"
+2026-06-12 13:14:54,161 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220804_schedule_next_run"
+2026-06-12 13:14:54,175 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220804_schedule_next_run"
+2026-06-12 13:14:54,187 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220805_schedule_rename_comment"
+2026-06-12 13:14:54,209 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220805_schedule_rename_comment"
+2026-06-12 13:14:54,226 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220819_role_manager"
+2026-06-12 13:14:54,238 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220819_role_manager"
+2026-06-12 13:14:54,251 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220819_user_manager"
+2026-06-12 13:14:54,279 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220819_user_manager"
+2026-06-12 13:14:54,287 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220820_quota"
+2026-06-12 13:14:54,302 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220820_quota"
+2026-06-12 13:14:54,317 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220820_user_crafty"
+2026-06-12 13:14:54,334 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220820_user_crafty"
+2026-06-12 13:14:54,346 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220821_shutdown_timeout"
+2026-06-12 13:14:54,367 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220821_shutdown_timeout"
+2026-06-12 13:14:54,392 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220912_user_pfp"
+2026-06-12 13:14:54,409 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220912_user_pfp"
+2026-06-12 13:14:54,422 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220926_user_theme"
+2026-06-12 13:14:54,434 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220926_user_theme"
+2026-06-12 13:14:54,447 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20221109_login_photo"
+2026-06-12 13:14:54,483 - [Crafty] - INFO     - app.classes.shared.migration - Done "20221109_login_photo"
+2026-06-12 13:14:54,506 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20230111_adding_login_opacity"
+2026-06-12 13:14:54,533 - [Crafty] - INFO     - app.classes.shared.migration - Done "20230111_adding_login_opacity"
+2026-06-12 13:14:54,555 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20230119_command_drop"
+2026-06-12 13:14:54,567 - [Crafty] - INFO     - app.classes.shared.migration - Done "20230119_command_drop"
+2026-06-12 13:14:54,577 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20230120_backup_command"
+2026-06-12 13:14:54,590 - [Crafty] - INFO     - app.classes.shared.migration - Done "20230120_backup_command"
+2026-06-12 13:14:54,600 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20230126_master_server"
+2026-06-12 13:14:54,609 - [Crafty] - INFO     - app.classes.shared.migration - Done "20230126_master_server"
+2026-06-12 13:14:54,617 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20230129_secrets_shh"
+2026-06-12 13:14:54,625 - [Crafty] - INFO     - app.classes.shared.migration - Done "20230129_secrets_shh"
+2026-06-12 13:14:54,633 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20230320_app_id"
+2026-06-12 13:14:54,640 - [Crafty] - INFO     - app.classes.shared.migration - Done "20230320_app_id"
+2026-06-12 13:14:54,646 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20230603_webhooks"
+2026-06-12 13:14:54,678 - [Crafty] - INFO     - app.classes.shared.migration - Done "20230603_webhooks"
+2026-06-12 13:14:54,686 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20230901_user_notif"
+2026-06-12 13:14:54,694 - [Crafty] - INFO     - app.classes.shared.migration - Done "20230901_user_notif"
+2026-06-12 13:14:54,701 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20231229_player_count"
+2026-06-12 13:14:54,710 - [Crafty] - INFO     - app.classes.shared.migration - Done "20231229_player_count"
+2026-06-12 13:14:54,719 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20240216_rework_servers_uuid"
+2026-06-12 13:14:54,731 - [Crafty] - INFO     - app.classes.shared.migration - Done "20240216_rework_servers_uuid"
+2026-06-12 13:14:54,744 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20240217_rework_servers_uuid_part2"
+2026-06-12 13:14:54,755 - [Crafty] - INFO     - app.classes.shared.migration - Done "20240217_rework_servers_uuid_part2"
+2026-06-12 13:14:54,762 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20240308_multi-backup"
+2026-06-12 13:14:54,791 - [Crafty] - INFO     - app.classes.shared.migration - Done "20240308_multi-backup"
+2026-06-12 13:14:54,805 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20240310_fixing_rework_servers_uuid"
+2026-06-12 13:14:54,818 - [Crafty] - INFO     - app.classes.shared.migration - Done "20240310_fixing_rework_servers_uuid"
+2026-06-12 13:14:54,833 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20240317_apikey_full_access"
+2026-06-12 13:14:54,840 - [Crafty] - INFO     - app.classes.shared.migration - Done "20240317_apikey_full_access"
+2026-06-12 13:14:54,849 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20240420_audit_log_drop"
+2026-06-12 13:14:54,854 - [Crafty] - INFO     - app.classes.shared.migration - Done "20240420_audit_log_drop"
+2026-06-12 13:14:54,862 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20240811_snapshot_backups"
+2026-06-12 13:14:54,869 - [Crafty] - INFO     - app.classes.shared.migration - Done "20240811_snapshot_backups"
+2026-06-12 13:14:54,879 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20250102_mfa"
+2026-06-12 13:14:54,887 - [Crafty] - INFO     - app.classes.shared.migration - Done "20250102_mfa"
+2026-06-12 13:14:54,892 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20250411_role_mfa_req"
+2026-06-12 13:14:54,901 - [Crafty] - INFO     - app.classes.shared.migration - Done "20250411_role_mfa_req"
+2026-06-12 13:14:54,910 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20250514_db_stats"
+2026-06-12 13:14:54,920 - [Crafty] - INFO     - app.classes.shared.migration - Done "20250514_db_stats"
+2026-06-12 13:14:54,925 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20250623_update_watcher"
+2026-06-12 13:14:54,934 - [Crafty] - INFO     - app.classes.shared.migration - Done "20250623_update_watcher"
+2026-06-12 13:14:54,944 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20250703_support_logs"
+2026-06-12 13:14:54,952 - [Crafty] - INFO     - app.classes.shared.migration - Done "20250703_support_logs"
+2026-06-12 13:14:54,963 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20260113_disable_password_auth"
+2026-06-12 13:14:54,972 - [Crafty] - INFO     - app.classes.shared.migration - Done "20260113_disable_password_auth"
+2026-06-12 13:14:54,979 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20260113_passkey"
+2026-06-12 13:14:54,986 - [Crafty] - INFO     - app.classes.shared.migration - Done "20260113_passkey"
+2026-06-12 13:14:54,994 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20260216_dashboard_columns"
+2026-06-12 13:14:55,003 - [Crafty] - INFO     - app.classes.shared.migration - Done "20260216_dashboard_columns"
+2026-06-12 13:14:55,016 - [Crafty] - INFO     - app.classes.shared.main_models - Fresh Install Detected - Creating Default Settings
+2026-06-12 13:14:58,806 - [Crafty] - ERROR    - app.classes.helpers.helpers - ntp.org ping failed. Falling back to google
+2026-06-12 13:15:02,856 - [Crafty] - INFO     - __main__ - Initializing all servers defined
+2026-06-12 13:15:02,861 - [Crafty] - INFO     - app.classes.helpers.helpers - SSL Cert File is set to: /crafty/app/config/web/certs/commander.cert.pem
+2026-06-12 13:15:02,862 - [Crafty] - INFO     - app.classes.helpers.helpers - SSL Key File is set to: /crafty/app/config/web/certs/commander.key.pem
+2026-06-12 13:15:02,866 - [Crafty] - INFO     - app.classes.helpers.helpers - Generating a self signed SSL
+2026-06-12 13:15:02,868 - [Crafty] - INFO     - app.classes.helpers.helpers - Generating a key pair. This might take a moment.
+2026-06-12 13:15:03,142 - [Crafty] - INFO     - app.classes.helpers.helpers - Self-signed certificate and key generation completed.
+2026-06-12 13:15:03,162 - [Crafty] - INFO     - app.classes.web.tornado_handler - Starting Web Server on ports https:8443
+2026-06-12 13:15:03,179 - [Crafty] - INFO     - app.classes.web.tornado_handler - https://172.18.0.2:8443 is up and ready for connections.
+2026-06-12 13:15:05,672 - [Crafty] - ERROR    - app.classes.helpers.helpers - /crafty/app/config/bigbucket.json does not exist
+2026-06-12 13:15:05,676 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Checking Big Bucket status
+2026-06-12 13:15:07,133 - [Crafty] - INFO     - __main__ - Checking Internet. This may take a minute.
+2026-06-12 13:15:09,135 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Manual bucket cache refresh initiated.
+2026-06-12 13:15:09,137 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Checking Big Bucket status
+2026-06-12 13:15:09,685 - [Crafty] - ERROR    - app.classes.helpers.helpers - Unable to check for new crafty version! 
+HTTPSConnectionPool(host='gitlab.com', port=443): Max retries exceeded with url: /api/v4/projects/20430749/repository/tags (Caused by NewConnectionError("HTTPSConnection(host='gitlab.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable"))
+2026-06-12 13:15:11,987 - [Crafty] - ERROR    - app.classes.big_bucket.bigbucket - Unable to connect to big bucket due to error: HTTPSConnectionPool(host='jars.arcadiatech.org', port=443): Read timed out. (read timeout=2)
+2026-06-12 13:15:11,991 - [Crafty] - ERROR    - app.classes.helpers.helpers - /crafty/app/config/hytale.json does not exist
+2026-06-12 13:15:11,993 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Checking Big Bucket status
+2026-06-12 13:15:12,283 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Big bucket is alive and responding as expected
+2026-06-12 13:15:13,836 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Big bucket is alive and responding as expected
+2026-06-12 13:15:13,842 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Automatic cache refresh initiated on /crafty/app/config/hytale.json due to old cache.
+2026-06-12 13:15:13,844 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Checking Big Bucket status
+2026-06-12 13:15:14,531 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Big bucket is alive and responding as expected
+2026-06-12 13:15:14,745 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Cache file successfully refreshed manually.
+2026-06-12 13:15:14,748 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Manual refresh completed.
+2026-06-12 13:15:14,897 - [Crafty] - INFO     - __main__ - Execution Mode: Non-interactive (e.g. 'python main.py')
+2026-06-12 13:15:14,899 - [Crafty] - INFO     - __main__ - Application path: '/crafty'
+2026-06-12 13:15:16,084 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Cache file successfully refreshed manually.
+2026-06-12 13:15:16,089 - [Crafty] - ERROR    - app.classes.helpers.helpers - /crafty/app/config/steamapps.json does not exist
+2026-06-12 13:15:16,091 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Checking Big Bucket status
+2026-06-12 13:15:16,714 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Big bucket is alive and responding as expected
+2026-06-12 13:15:16,718 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Automatic cache refresh initiated on /crafty/app/config/steamapps.json due to old cache.
+2026-06-12 13:15:16,720 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Checking Big Bucket status
+2026-06-12 13:15:17,208 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Big bucket is alive and responding as expected
+2026-06-12 13:15:17,657 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Cache file successfully refreshed manually.
+2026-06-12 13:15:18,733 - [Crafty] - ERROR    - app.classes.helpers.helpers - Unable to check for new crafty version! 
+HTTPSConnectionPool(host='gitlab.com', port=443): Read timed out. (read timeout=1)
+2026-06-12 13:15:18,742 - [Crafty] - INFO     - __main__ - Removing old temp dirs
+2026-06-12 13:16:02,398 - [Crafty] - INFO     - app.classes.web.routes.api.auth.login - User: 1 Logged in from IP: 36.73.34.192
+2026-06-12 13:16:02,416 - [Crafty] - INFO     - audit_log - logged in via the API
+2026-06-12 13:16:23,579 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Checking Big Bucket status
+2026-06-12 13:16:24,011 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Big bucket is alive and responding as expected
+2026-06-12 13:16:29,518 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Checking Big Bucket status
+2026-06-12 13:16:30,065 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Big bucket is alive and responding as expected
+2026-06-12 13:16:42,991 - [Crafty] - INFO     - app.classes.shared.main_controller - No server.properties found on import.Creating one with port selection of 0
+2026-06-12 13:16:43,022 - [Crafty] - INFO     - app.classes.controllers.servers_controller - Checking to see if we already registered 0485361a-54d5-458e-adc7-75d8d410f06a
+2026-06-12 13:16:43,034 - [Crafty] - WARNING  - app.classes.models.server_stats - Error try to create the db_stats folder for server : [Errno 17] File exists: '/crafty/app/config/db/servers/0485361a-54d5-458e-adc7-75d8d410f06a'
+2026-06-12 13:16:43,037 - [Crafty] - INFO     - app.classes.shared.migration - Starting migrations
+2026-06-12 13:16:43,117 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220427_init"
+2026-06-12 13:16:43,125 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220427_init"
+2026-06-12 13:16:43,134 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20220817_schedule_rename_downloading"
+2026-06-12 13:16:43,142 - [Crafty] - INFO     - app.classes.shared.migration - Done "20220817_schedule_rename_downloading"
+2026-06-12 13:16:43,151 - [Crafty] - INFO     - app.classes.shared.migration - Migrate "20230827_add_icon"
+2026-06-12 13:16:43,158 - [Crafty] - INFO     - app.classes.shared.migration - Done "20230827_add_icon"
+2026-06-12 13:16:43,256 - [Crafty] - INFO     - app.classes.shared.server - Creating Server object: 0485361a-54d5-458e-adc7-75d8d410f06a | Server Name: Dunia Saniya | Auto Start: False
+2026-06-12 13:16:48,275 - [Crafty] - WARNING  - app.classes.remote_stats.raknet_ping - Got timeout while issuing bedrock ping to 127.0.0.1:19132
+2026-06-12 13:16:50,114 - [Crafty] - ERROR    - app.classes.helpers.helpers - Unable to resolve remote bedrock download url! 
+HTTPSConnectionPool(host='net-secondary.web.minecraft-services.net', port=443): Read timed out. (read timeout=1)
+2026-06-12 13:16:58,075 - [Crafty] - ERROR    - app.classes.helpers.helpers - ntp.org ping failed. Falling back to google
+2026-06-12 13:17:00,484 - [Crafty] - INFO     - app.classes.big_bucket.bigbucket - Checking Big Bucket status
+2026-06-12 13:17:03,953 - [Crafty] - ERROR    - app.classes.big_bucket.bigbucket - Unable to connect to big bucket due to error: HTTPSConnectionPool(host='jars.arcadiatech.org', port=443): Read timed out. (read timeout=2)
+2026-06-12 13:17:15,190 - [Crafty] - WARNING  - tornado.general - SSL Error on 33 ('172.18.0.1', 53922): [SSL: HTTP_REQUEST] http request (_ssl.c:1000)
+2026-06-12 13:17:16,329 - [Crafty] - WARNING  - tornado.general - SSL Error on 33 ('172.18.0.1', 53938): [SSL: HTTP_REQUEST] http request (_ssl.c:1000)
+2026-06-12 13:17:21,391 - [Crafty] - WARNING  - tornado.general - SSL Error on 33 ('172.18.0.1', 57496): [SSL: HTTP_REQUEST] http request (_ssl.c:1000)
+2026-06-12 13:17:21,978 - [Crafty] - WARNING  - tornado.general - SSL Error on 33 ('172.18.0.1', 57500): [SSL: HTTP_REQUEST] http request (_ssl.c:1000)
+2026-06-12 13:17:23,038 - [Crafty] - WARNING  - tornado.general - SSL Error on 33 ('172.18.0.1', 57514): [SSL: HTTP_REQUEST] http request (_ssl.c:1000)
+2026-06-12 13:17:23,745 - [Crafty] - WARNING  - tornado.general - SSL Error on 33 ('172.18.0.1', 57526): [SSL: HTTP_REQUEST] http request (_ssl.c:1000)
+2026-06-12 13:17:24,002 - [Crafty] - WARNING  - tornado.general - SSL Error on 33 ('172.18.0.1', 57528): [SSL: HTTP_REQUEST] http request (_ssl.c:1000)
+2026-06-12 13:17:24,248 - [Crafty] - WARNING  - tornado.general - SSL Error on 33 ('172.18.0.1', 57542): [SSL: HTTP_REQUEST] http request (_ssl.c:1000)

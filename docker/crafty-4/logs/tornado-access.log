@@ -1,0 +1,952 @@
+2026-06-12 13:15:25,971 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/favicon.ico",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.89ms"
+}
+2026-06-12 13:15:27,202 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 302,
+    "Method": "GET",
+    "URL": "/",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.49ms"
+}
+2026-06-12 13:15:27,850 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 302,
+    "Method": "GET",
+    "URL": "/panel/dashboard",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.91ms"
+}
+2026-06-12 13:15:28,488 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/login?next=%2Fpanel%2Fdashboard",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "22.44ms"
+}
+2026-06-12 13:15:28,690 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/mdi/css/materialdesignicons.min.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "4.26ms"
+}
+2026-06-12 13:15:28,746 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/typicons/typicons.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.77ms"
+}
+2026-06-12 13:15:28,748 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/static/assest/css/internal/root.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "3.29ms"
+}
+2026-06-12 13:15:28,931 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/crafty.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.94ms"
+}
+2026-06-12 13:15:28,994 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/vendor.bundle.base.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "3.36ms"
+}
+2026-06-12 13:15:29,042 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/bootbox.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.11ms"
+}
+2026-06-12 13:15:29,338 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/misc.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.64ms"
+}
+2026-06-12 13:15:29,342 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/off-canvas.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.55ms"
+}
+2026-06-12 13:15:29,348 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/images/auth/login_1.jpg",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "6.84ms"
+}
+2026-06-12 13:15:29,938 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/flag-icon-css/css/flag-icon.min.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "3.82ms"
+}
+2026-06-12 13:15:29,942 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/images/logo_long.svg",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "7.95ms"
+}
+2026-06-12 13:15:31,143 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/partial/crafty-login_page.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.78ms"
+}
+2026-06-12 13:15:31,145 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/ti-icons/css/themify-icons.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "4.34ms"
+}
+2026-06-12 13:15:31,148 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/themes/default.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "6.81ms"
+}
+2026-06-12 13:15:31,150 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/todolist.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "8.73ms"
+}
+2026-06-12 13:15:31,153 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/settings.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "10.91ms"
+}
+2026-06-12 13:15:31,232 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/base-style.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "18.10ms"
+}
+2026-06-12 13:15:31,238 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/css/vendor.bundle.base.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.54ms"
+}
+2026-06-12 13:15:31,241 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/hoverable-collapse.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "3.89ms"
+}
+2026-06-12 13:15:31,243 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/passkey.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "5.42ms"
+}
+2026-06-12 13:15:31,244 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/static/assets/css/login.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "6.55ms"
+}
+2026-06-12 13:15:36,905 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/fonts/Atkinson_Hyperlegible_Next/AtkinsonHyperlegible.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.98ms"
+}
+2026-06-12 13:15:37,220 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/vendor.bundle.base.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.79ms"
+}
+2026-06-12 13:15:37,557 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/fonts/Atkinson_Hyperlegible_Next/AtkinsonHyperlegibleNext-VariableFont_wght.ttf",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.16ms"
+}
+2026-06-12 13:15:38,692 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/off-canvas.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.04ms"
+}
+2026-06-12 13:15:38,696 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/misc.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.01ms"
+}
+2026-06-12 13:15:38,698 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/todolist.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.71ms"
+}
+2026-06-12 13:15:38,701 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/hoverable-collapse.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.89ms"
+}
+2026-06-12 13:15:38,703 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/settings.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.56ms"
+}
+2026-06-12 13:15:38,712 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/passkey.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.95ms"
+}
+2026-06-12 13:15:38,714 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/bootbox.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.73ms"
+}
+2026-06-12 13:15:38,736 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 400,
+    "Method": "POST",
+    "URL": "/api/v2/auth/passkey/login/options/",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "6.80ms"
+}
+2026-06-12 13:15:38,739 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/service-worker.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.79ms"
+}
+2026-06-12 13:15:39,090 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/images/favicon.png",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.17ms"
+}
+2026-06-12 13:15:39,334 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/images/logo_small.svg",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.87ms"
+}
+2026-06-12 13:16:02,423 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "POST",
+    "URL": "/api/v2/auth/login/",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "298.48ms"
+}
+2026-06-12 13:16:02,691 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/panel/dashboard",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "139.66ms"
+}
+2026-06-12 13:16:02,965 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/fontawesome6/css/all.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.49ms"
+}
+2026-06-12 13:16:02,972 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/phosphoricons/regular/style.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.35ms"
+}
+2026-06-12 13:16:03,027 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/phosphoricons/fill/style.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "3.36ms"
+}
+2026-06-12 13:16:03,049 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/phosphoricons/thin/style.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "3.54ms"
+}
+2026-06-12 13:16:03,055 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/phosphoricons/light/style.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "9.60ms"
+}
+2026-06-12 13:16:03,063 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/phosphoricons/duotone/style.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "17.05ms"
+}
+2026-06-12 13:16:03,067 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/vendors/datatables.min.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "20.44ms"
+}
+2026-06-12 13:16:03,076 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/phosphoricons/bold/style.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "5.86ms"
+}
+2026-06-12 13:16:03,082 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/partial/crafty-notification.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "11.38ms"
+}
+2026-06-12 13:16:03,087 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/crafty-toggle-btn.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "15.67ms"
+}
+2026-06-12 13:16:03,091 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/internal/root.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "19.61ms"
+}
+2026-06-12 13:16:03,100 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/internal/anti-lockout.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "27.41ms"
+}
+2026-06-12 13:16:03,291 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/partial/crafty-warn.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "9.02ms"
+}
+2026-06-12 13:16:03,293 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/themes/light.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "10.61ms"
+}
+2026-06-12 13:16:03,298 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/chart.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "14.04ms"
+}
+2026-06-12 13:16:03,300 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/themes/dark.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "10.12ms"
+}
+2026-06-12 13:16:03,771 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/themes/ronald.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.15ms"
+}
+2026-06-12 13:16:03,776 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/jquery.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "5.04ms"
+}
+2026-06-12 13:16:04,258 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/partial/crafty-sidebar.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.63ms"
+}
+2026-06-12 13:16:04,544 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/images/faces-clipart/pic-3.png",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.02ms"
+}
+2026-06-12 13:16:04,653 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/chartjs-plugin-zoom.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.11ms"
+}
+2026-06-12 13:16:04,662 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/css/bootstrap-toggle.min.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.37ms"
+}
+2026-06-12 13:16:04,709 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/hammer.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.44ms"
+}
+2026-06-12 13:16:08,811 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/jquery.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.10ms"
+}
+2026-06-12 13:16:09,679 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/partial/crafty-footer.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.19ms"
+}
+2026-06-12 13:16:09,690 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/motd.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.69ms"
+}
+2026-06-12 13:16:09,698 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/datatables.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "10.48ms"
+}
+2026-06-12 13:16:09,705 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/jquery-ui.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "4.12ms"
+}
+2026-06-12 13:16:09,708 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/css/jquery-ui.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "6.78ms"
+}
+2026-06-12 13:16:09,740 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/css/jquery-ui.structure.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "7.28ms"
+}
+2026-06-12 13:16:09,747 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/bootstrap-toggle.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "12.56ms"
+}
+2026-06-12 13:16:10,034 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/phosphoricons/regular/Phosphor.woff2",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "4.47ms"
+}
+2026-06-12 13:16:10,037 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/chartjs-plugin-zoom.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "7.09ms"
+}
+2026-06-12 13:16:10,040 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/hammer.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "9.70ms"
+}
+2026-06-12 13:16:10,043 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/phosphoricons/fill/Phosphor-Fill.woff2",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "13.15ms"
+}
+2026-06-12 13:16:10,047 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/motd.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "16.42ms"
+}
+2026-06-12 13:16:10,053 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/fonts/Atkinson_Hyperlegible_Next/AtkinsonHyperlegibleNext-Italic-VariableFont_wght.ttf",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "3.53ms"
+}
+2026-06-12 13:16:10,059 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/mdi/fonts/materialdesignicons-webfont.woff2?v=3.7.95",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "9.11ms"
+}
+2026-06-12 13:16:10,065 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/chart.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "15.03ms"
+}
+2026-06-12 13:16:10,068 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/cdn.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "17.34ms"
+}
+2026-06-12 13:16:11,425 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/phosphoricons/bold/Phosphor-Bold.woff2",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "5.07ms"
+}
+2026-06-12 13:16:11,434 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/datatables.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "12.91ms"
+}
+2026-06-12 13:16:11,979 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 101,
+    "Method": "GET",
+    "URL": "/ws?page=%2Fpanel%2Fdashboard&page_query_params=",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.76ms"
+}
+2026-06-12 13:16:15,471 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/bootstrap-toggle.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.79ms"
+}
+2026-06-12 13:16:15,487 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/jquery-ui.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "18.20ms"
+}
+2026-06-12 13:16:15,495 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/js/cdn.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.27ms"
+}
+2026-06-12 13:16:21,730 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/api/v2/crafty/announcements/",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "6230.72ms"
+}
+2026-06-12 13:16:21,733 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/service-worker.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.10ms"
+}
+2026-06-12 13:16:24,063 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/server/step1",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2330.69ms"
+}
+2026-06-12 13:16:24,311 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/fontawesome6/css/all.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.20ms"
+}
+2026-06-12 13:16:24,323 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/vendors/bootstrap-select-1.13.18.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.77ms"
+}
+2026-06-12 13:16:24,647 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/partial/crafty-wizard.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.07ms"
+}
+2026-06-12 13:16:24,938 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/root-dir.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.78ms"
+}
+2026-06-12 13:16:24,941 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/bootstrap-select-1.13.18.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.21ms"
+}
+2026-06-12 13:16:24,944 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/upload.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.15ms"
+}
+2026-06-12 13:16:25,197 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/root-dir.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.96ms"
+}
+2026-06-12 13:16:25,401 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 101,
+    "Method": "GET",
+    "URL": "/ws?page=%2Fserver%2Fstep1&page_query_params=",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.09ms"
+}
+2026-06-12 13:16:25,787 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/upload.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.55ms"
+}
+2026-06-12 13:16:27,599 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/api/v2/crafty/announcements/",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1796.36ms"
+}
+2026-06-12 13:16:30,102 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/server/bedrock_step1",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2470.72ms"
+}
+2026-06-12 13:16:30,109 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/service-worker.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.28ms"
+}
+2026-06-12 13:16:30,112 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/bootstrap-select-1.13.18.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.09ms"
+}
+2026-06-12 13:16:30,476 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/fontawesome6/css/all.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.68ms"
+}
+2026-06-12 13:16:33,063 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/api/v2/crafty/announcements/",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2207.03ms"
+}
+2026-06-12 13:16:33,066 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 101,
+    "Method": "GET",
+    "URL": "/ws?page=%2Fserver%2Fbedrock_step1&page_query_params=",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.01ms"
+}
+2026-06-12 13:16:33,073 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/service-worker.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "7.47ms"
+}
+2026-06-12 13:16:50,645 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 503,
+    "Method": "POST",
+    "URL": "/api/v2/servers/",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "7782.42ms"
+}
+2026-06-12 13:17:03,996 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/server/bedrock_step1",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "7177.03ms"
+}
+2026-06-12 13:17:04,554 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/fontawesome6/css/all.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.54ms"
+}
+2026-06-12 13:17:04,778 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 101,
+    "Method": "GET",
+    "URL": "/ws?page=%2Fserver%2Fbedrock_step1&page_query_params=",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.66ms"
+}
+2026-06-12 13:17:08,842 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/api/v2/crafty/announcements/",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "3754.51ms"
+}
+2026-06-12 13:17:08,848 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/service-worker.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.46ms"
+}
+2026-06-12 13:17:28,745 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/panel/server_detail?id=0485361a-54d5-458e-adc7-75d8d410f06a",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "226.52ms"
+}
+2026-06-12 13:17:28,969 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/fontawesome6/css/all.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.06ms"
+}
+2026-06-12 13:17:28,975 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/moment/moment.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.91ms"
+}
+2026-06-12 13:17:29,154 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/moment/moment.min.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.09ms"
+}
+2026-06-12 13:17:29,441 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/css/partial/crafty-terminal.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.16ms"
+}
+2026-06-12 13:17:29,585 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/static/assets/fonts/Atkinson_Hyperlegible_Next/AtkinsonHyperlegibleMono-VariableFont_wght.ttf",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2.78ms"
+}
+2026-06-12 13:17:32,168 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/api/v2/crafty/announcements/",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "2558.49ms"
+}
+2026-06-12 13:17:32,227 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/api/v2/servers/0485361a-54d5-458e-adc7-75d8d410f06a/logs?colors=true",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "22.70ms"
+}
+2026-06-12 13:17:32,232 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 101,
+    "Method": "GET",
+    "URL": "/ws?page=%2Fpanel%2Fserver_detail&page_query_params=%3Fid%3D0485361a-54d5-458e-adc7-75d8d410f06a",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "26.52ms"
+}
+2026-06-12 13:17:32,267 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/api/v2/servers/0485361a-54d5-458e-adc7-75d8d410f06a",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "24.49ms"
+}
+2026-06-12 13:17:33,756 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/static/assets/js/shared/service-worker.js",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.77ms"
+}
+2026-06-12 13:17:54,842 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/panel/server_detail?id=0485361a-54d5-458e-adc7-75d8d410f06a",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "216.79ms"
+}
+2026-06-12 13:17:54,962 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/fontawesome6/css/all.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.15ms"
+}
+2026-06-12 13:17:58,667 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/api/v2/crafty/announcements/",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "3546.82ms"
+}
+2026-06-12 13:17:58,737 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/api/v2/servers/0485361a-54d5-458e-adc7-75d8d410f06a",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "10.13ms"
+}
+2026-06-12 13:17:58,955 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 200,
+    "Method": "GET",
+    "URL": "/panel/server_detail?id=0485361a-54d5-458e-adc7-75d8d410f06a",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "227.22ms"
+}
+2026-06-12 13:17:59,116 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/api/v2/servers/0485361a-54d5-458e-adc7-75d8d410f06a/logs?colors=true",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "14.78ms"
+}
+2026-06-12 13:17:59,520 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 101,
+    "Method": "GET",
+    "URL": "/ws?page=%2Fpanel%2Fserver_detail&page_query_params=%3Fid%3D0485361a-54d5-458e-adc7-75d8d410f06a",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.92ms"
+}
+2026-06-12 13:17:59,811 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 404,
+    "Method": "GET",
+    "URL": "/static/assets/vendors/fontawesome6/css/all.css",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "1.09ms"
+}
+2026-06-12 13:18:00,269 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/api/v2/servers/0485361a-54d5-458e-adc7-75d8d410f06a",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "12.67ms"
+}
+2026-06-12 13:18:00,283 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/api/v2/servers/0485361a-54d5-458e-adc7-75d8d410f06a/logs?colors=true",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "11.24ms"
+}
+2026-06-12 13:18:00,506 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 101,
+    "Method": "GET",
+    "URL": "/ws?page=%2Fpanel%2Fserver_detail&page_query_params=%3Fid%3D0485361a-54d5-458e-adc7-75d8d410f06a",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "0.87ms"
+}
+2026-06-12 13:18:06,981 - [Tornado] - [Access] - INFO - {
+    "Status_Code": 304,
+    "Method": "GET",
+    "URL": "/api/v2/crafty/announcements/",
+    "Remote_IP": "172.18.0.1",
+    "Elapsed_Time": "4639.09ms"
+}
